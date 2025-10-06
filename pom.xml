@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.2.5</version> <!-- Você pode usar uma versão mais recente se desejar -->
+        <version>3.5.6</version> <!-- Você pode usar uma versão mais recente se desejar -->
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
@@ -17,6 +17,11 @@
         <java.version>17</java.version>
     </properties>
     <dependencies>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter</artifactId>
+		</dependency>
+
         <!-- Starter para usar JDBC com o HikariCP (pool de conexões) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
